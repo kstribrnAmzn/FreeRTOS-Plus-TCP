@@ -1,5 +1,8 @@
 Documentation and download available at https://www.FreeRTOS.org/
 
+Changes between FreeRTOS-plus-TCP V0.0.0 and V4.4.2 released December 14, 2026:
+	+ Test release for the immutable release workflow. Not a real release.
+
 Changes between FreeRTOS-plus-TCP V4.4.2 and V4.4.1 released October 16, 2026:
 	+ Add Router Advertisement validations for RFC 4861 section 6.1.2
 	  (#1369). An RA is now accepted only when it arrives from a link-local
