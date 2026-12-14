@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Release
-        uses: FreeRTOS/CI-CD-Github-Actions/release@main
+        uses: kstribrnAmzn/CI-CD-Github-Actions/release@main
         with:
           version_number: ${{ github.event.inputs.version_number }}
           branch: ${{ github.event.inputs.branch }}
