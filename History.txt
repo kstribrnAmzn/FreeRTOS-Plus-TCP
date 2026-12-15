@@ -1,5 +1,9 @@
 Documentation and download available at https://www.FreeRTOS.org/
 
+Changes between FreeRTOS-plus-TCP V0.0.1 and V0.0.0 released December 14, 2026:
+	+ Test release for the automatic publish step of the immutable release
+	  workflow. Not a real release.
+
 Changes between FreeRTOS-plus-TCP V0.0.0 and V4.4.2 released December 14, 2026:
 	+ Test release for the immutable release workflow. Not a real release.
 
