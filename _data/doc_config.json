@@ -1,6 +1,7 @@
 {
   "name": "FreeRTOS-Plus-TCP",
   "releases": [
+    "V0.0.1",
     "V0.0.0"
   ],
   "branches": [
